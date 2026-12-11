@@ -2,7 +2,7 @@
 
 I build AI automation for real businesses, starting with my own.
 
-In 2017 I started CMP Trading Room, an online trading education business. Since then I have built the AI system that runs most of its day-to-day work: more than 80 automated jobs and about 350 scripts on Claude (Claude Code, the Claude API, skills, connectors and scheduled jobs). It saves me at least 20 hours a week. The API costs come to about $70 a month, plus a Claude subscription.
+In 2017 I started CMP Trading Room, an online trading education business. Since then I have built the AI system that runs most of its day-to-day work: more than 80 automated jobs and about 350 scripts on Claude (Claude Code, the Claude API, skills, connectors and scheduled jobs). It saves me at least 20 hours a week. The API use comes to about $70 a month, which the credit in my Claude plan covers.
 
 Before that I was a graduate project manager on two SAP warehouse projects, for Bentley Motors and Warburtons.
 
