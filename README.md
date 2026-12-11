@@ -22,6 +22,6 @@ Cleaned-up, standalone versions of systems I run every day. Each one has tests y
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/callum-parker1997/)
+[My site](https://callumparker2903-bit.github.io) | [LinkedIn](https://www.linkedin.com/in/callum-parker1997/)
 
 Based in Newark, Nottinghamshire, UK. Open to AI automation and AI operations roles, remote first.
