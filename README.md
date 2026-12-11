@@ -20,6 +20,15 @@ Cleaned-up, standalone versions of systems I run every day. Each one has tests y
 - **[youtube-quota-guard](https://github.com/callumparker-ai/youtube-quota-guard)**: one approval queue for YouTube title and thumbnail changes that never runs the channel out of quota.
 - **[claude-cost-logger](https://github.com/callumparker-ai/claude-cost-logger)**: records the cost of every Claude API call by script and job, with a one-line daily summary.
 
+## Recent work (autumn 2026)
+
+- **Live stream setup:** Schedules my YouTube broadcast each weekday, writes the title with Claude and builds the thumbnail. One morning my PC slept and the stream went out without a thumbnail, so I added a fallback for late starts.
+- **Approvals in Discord:** Every short video arrives as a card in Discord. It only gets booked if I press Approve.
+- **YouTube quota guard:** Other tasks used up most of a day's API quota, so it now counts calls and keeps 4,000 units a day back for uploads.
+- **Monitoring:** Each automation on my PC reports when it last ran, and the cost of each Claude API call is logged.
+
+Built with Claude Code, Python, the YouTube API and Discord.
+
 ## Contact
 
 [My site](https://callumparker-ai.github.io) | [LinkedIn](https://www.linkedin.com/in/callum-parker1997/)
