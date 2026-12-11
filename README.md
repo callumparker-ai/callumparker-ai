@@ -16,12 +16,12 @@ Before that I was a graduate project manager on two SAP warehouse projects, for 
 
 Cleaned-up, standalone versions of systems I run every day. Each one has tests you can run without any accounts or keys.
 
-- **[shorts-rule-gate](https://github.com/callumparker2903-bit/shorts-rule-gate)**: checks short video clips against a written rulebook, with free checks first and one Claude check last, before a person approves them.
-- **[youtube-quota-guard](https://github.com/callumparker2903-bit/youtube-quota-guard)**: one approval queue for YouTube title and thumbnail changes that never runs the channel out of quota.
-- **[claude-cost-logger](https://github.com/callumparker2903-bit/claude-cost-logger)**: records the cost of every Claude API call by script and job, with a one-line daily summary.
+- **[shorts-rule-gate](https://github.com/callumparker-ai/shorts-rule-gate)**: checks short video clips against a written rulebook, with free checks first and one Claude check last, before a person approves them.
+- **[youtube-quota-guard](https://github.com/callumparker-ai/youtube-quota-guard)**: one approval queue for YouTube title and thumbnail changes that never runs the channel out of quota.
+- **[claude-cost-logger](https://github.com/callumparker-ai/claude-cost-logger)**: records the cost of every Claude API call by script and job, with a one-line daily summary.
 
 ## Contact
 
-[My site](https://callumparker2903-bit.github.io) | [LinkedIn](https://www.linkedin.com/in/callum-parker1997/)
+[My site](https://callumparker-ai.github.io) | [LinkedIn](https://www.linkedin.com/in/callum-parker1997/)
 
 Based in Newark, Nottinghamshire, UK. Open to AI automation and AI operations roles, remote first.
