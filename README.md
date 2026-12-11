@@ -4,7 +4,7 @@ I build AI automation for real businesses, starting with my own.
 
 In 2017 I started CMP Trading Room, an online trading education business. Since then I've automated most of its day-to-day work with Claude: setting up the daily live show, cutting the videos and checking each clip before I approve it. It's more than 80 automations now (Claude Code, the Claude API, skills, connectors and scheduled tasks), and they save me at least 20 hours a week.
 
-Before that I was a graduate project manager on two SAP warehouse projects, for Bentley Motors and Warburtons.
+I've also worked as a graduate project manager on two SAP warehouse projects, for Bentley Motors and Warburtons.
 
 ## How I build
 
