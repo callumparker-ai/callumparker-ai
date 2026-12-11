@@ -23,7 +23,7 @@ Cleaned-up, standalone versions of systems I run every day. Each one has tests y
 ## Recent work (autumn 2026)
 
 - **Live stream setup:** Schedules my YouTube broadcast each weekday, writes the title with Claude and builds the thumbnail. One morning my PC slept and the stream went out without a thumbnail, so I added a fallback for late starts.
-- **Approvals in Discord:** Every short video arrives as a card in Discord. It only gets booked if I press Approve.
+- **Discord bot and Claude agents:** I type a task in Discord, the bot files it, and the right Claude Code agent picks it up and marks it done. Every short video also arrives there as a card, and only gets booked if I press Approve.
 - **YouTube quota guard:** Other tasks used up most of a day's API quota, so it now counts calls and keeps 4,000 units a day back for uploads.
 - **Monitoring:** Each automation on my PC reports when it last ran, and the cost of each Claude API call is logged.
 
