@@ -16,6 +16,7 @@ I've also worked as a graduate project manager on two SAP warehouse projects, fo
 
 Cleaned-up, standalone versions of systems I run every day. Each one has tests you can run without any accounts or keys.
 
+- **[idea-to-agent](https://github.com/callumparker-ai/idea-to-agent)**: takes an idea sent as a message, files it for the right AI agent and holds anything public until a person approves it.
 - **[shorts-rule-gate](https://github.com/callumparker-ai/shorts-rule-gate)**: checks short video clips against a written rulebook, with free checks first and one Claude check last, before a person approves them.
 - **[youtube-quota-guard](https://github.com/callumparker-ai/youtube-quota-guard)**: one approval queue for YouTube title and thumbnail changes that never runs the channel out of quota.
 - **[claude-cost-logger](https://github.com/callumparker-ai/claude-cost-logger)**: records the cost of every Claude API call by script and job, with a one-line daily summary.
