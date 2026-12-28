@@ -2,7 +2,7 @@
 
 I build AI automation for real businesses, starting with my own.
 
-I trade the financial markets with an automated system and run CMP Trading Room, an online education business I started in 2017. I've automated most of its routine work with Claude: customer access, failed payments, daily checks, reports and short videos. It's more than 80 automations now, and they save me at least 20 hours a week.
+I run CMP Trading Room, an online education business I started in 2017. A lot of it now runs on automations I've built. I've automated most of its routine work with Claude: customer access, failed payments, daily checks, reports and short videos. It's more than 80 automations now, and they save me at least 20 hours a week.
 
 I've also worked as a graduate project manager on two SAP warehouse projects, for Bentley Motors and Warburtons.
 
